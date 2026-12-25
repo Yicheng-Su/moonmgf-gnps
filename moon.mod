@@ -1,0 +1,6 @@
+name = "Yicheng-Su/moonmgf-gnps"
+version = "0.1.0"
+readme = "README.md"
+repository = "https://github.com/Yicheng-Su/moonmgf-gnps"
+license = "MIT"
+preferred_target = "native"
